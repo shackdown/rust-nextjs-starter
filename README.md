@@ -25,6 +25,28 @@ A minimal, open-source full-stack starter with a Rust API, a background worker, 
 └── .env.example          # Environment variable template
 ```
 
+## Using this template
+
+This repository is a GitHub template — use it as the starting point for a new project instead of forking it.
+
+**Option A: GitHub UI**
+
+Click **Use this template** → **Create a new repository** on the [repository page](https://github.com/shackdown/rust-nextjs-starter), then clone your new repo.
+
+**Option B: GitHub CLI**
+
+```bash
+gh repo create my-new-project --template shackdown/rust-nextjs-starter --public --clone
+cd my-new-project
+```
+
+After creating your project, personalize it:
+
+- Update the package name in `README.md` and `repository` in `Cargo.toml`.
+- Rename the crates (`crates/api`, `crates/core`, `crates/worker`) and the `web` package in `apps/web/package.json` if you want project-specific names.
+- Update `LICENSE` with your own copyright holder if you're not using MIT/keeping the original author.
+- Fill in `.env.example` as you introduce real environment variables, then copy it to `.env`.
+
 ## Prerequisites
 
 - Rust 1.85 or newer

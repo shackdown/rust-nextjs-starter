@@ -6,12 +6,12 @@ resolver = "3"
 edition = "2024"
 rust-version = "1.85"
 license = "MIT"
-repository = "https://github.com/your-org/rust-nextjs-starter"
+repository = "https://github.com/shackdown/rust-nextjs-starter"
 
 [workspace.dependencies]
 anyhow = "1.0"
 axum = "0.8"
 serde = { version = "1.0", features = ["derive"] }
-tokio = { version = "1.48", features = ["macros", "rt-multi-thread", "signal"] }
+tokio = { version = "1.53", features = ["macros", "rt-multi-thread", "signal"] }
 tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
