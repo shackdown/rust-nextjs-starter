@@ -1,0 +1,7 @@
+packages:
+  - "apps/*"
+
+# Explicitly allow the small set of dependency build scripts required by Next.js.
+allowBuilds:
+  sharp: true
+  unrs-resolver: true
